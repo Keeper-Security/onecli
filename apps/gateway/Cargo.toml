@@ -76,7 +76,7 @@ http-body = "1"
 http-body-util = "0.1"
 hyper = { version = "1", features = ["http1", "server", "client"] }
 hyper-util = { version = "0.1", features = ["tokio"] }
-jsonwebtoken = "9"
+jsonwebtoken = "10"
 percent-encoding = "2"
 # The real PostgreSQL parser (libpg_query, vendored C built by `cc` + bindgen,
 # so the build images carry clang). The database front door classifies every
